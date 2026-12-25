@@ -1,81 +1,75 @@
-# Hi, I'm Ubyd
+# Halo, saya Ubyd
 
 <p align="center">
-  <img src="assets/akuhsilogo.jpeg" alt="Sticker of me holding the HSI Boarding School logo with the caption 'aku haesi'" width="400">
+  <img src="assets/akuhsilogo.jpeg" alt="Stiker saya memegang logo HSI Boarding School" width="400">
 </p>
 
-<p align="center"><i>"aku haesi" — yes, that's my school, and yes, I'm proud of it.</i></p>
+<p align="center"><i>Saya bangga menjadi bagian dari HSI Boarding School.</i></p>
 
 ---
 
-## About Me
+## Tentang Saya
 
-I'm **Ubaidillah Syifa Ahmad**, but everyone calls me **Ubyd**. I'm a student at **HSI Boarding School**, where my laptop time is limited, so I make every minute of it count.
+Nama saya **Ubaidillah Syifa Ahmad**, biasa dipanggil **Ubyd**. Saya adalah siswa di **HSI Boarding School**. Waktu penggunaan laptop di sekolah terbatas, sehingga saya berusaha memanfaatkannya secara optimal.
 
-I like building things with **code**, running **local AI** on my own machine, and wiring up **AI agents** that do the boring work for me, so I can spend my time on the fun work.
+Saya tertarik mengembangkan perangkat lunak, menjalankan **kecerdasan buatan (AI) secara lokal**, serta mengembangkan **agen AI** untuk mengotomatiskan tugas berulang.
 
-I've already built a bunch of projects, and I'm still shipping more.
+Saya telah mengembangkan sejumlah proyek dan terus memperluas pengalaman melalui proyek baru.
 
-- **OS:** Arch Linux (with Caelestia), previously Ubuntu. Yes, I use Arch, btw.
-- **AI:** local models, AI agents, and automation
-- **Code:** Flutter, React, Python, and whatever the project needs
-- **Base:** HSI Boarding School, where the Wi-Fi and the laptop hours are both limited
+- **Sistem operasi:** Arch Linux dengan Caelestia, sebelumnya Ubuntu
+- **AI:** model lokal, agen AI, dan otomatisasi
+- **Pemrograman:** Flutter, React, Python, dan teknologi lain sesuai kebutuhan proyek
+- **Lokasi:** HSI Boarding School, dengan akses Wi-Fi dan waktu penggunaan laptop yang terbatas
 
-## Skills
+## Keahlian
 
-| Category | Stack |
+| Kategori | Teknologi |
 | :--- | :--- |
-| Mobile | Flutter, Dart, React Native |
-| Web | React, Three.js, JavaScript, HTML, CSS (the classics, they never go out of style) |
-| Scripting | Python, Bash |
+| Seluler | Flutter, Dart, React Native |
+| Web | React, Three.js, JavaScript, HTML, CSS |
+| Skrip | Python, Bash |
 | Backend | Firebase |
 
-## My Terminal
+## Terminal Saya
 
-Arch Linux, fish shell, and an `AIHUB` launcher menu so all my AI tools are one number away.
+Saya menggunakan Arch Linux, fish shell, dan menu peluncur `AIHUB` untuk mengakses berbagai alat AI melalui pilihan bernomor.
 
 <p align="center">
-  <img src="assets/terminal.png" alt="My Arch Linux terminal showing system info and the AIHUB menu for launching AI tools" width="700">
+  <img src="assets/terminal.png" alt="Terminal Arch Linux yang menampilkan informasi sistem dan menu AIHUB untuk menjalankan alat AI" width="700">
 </p>
 
-## What I'm Into
+## Bidang Minat
 
-| Area | What I do |
+| Bidang | Kegiatan |
 | :--- | :--- |
-| AI Agents | Automate repetitive tasks so I don't have to |
-| Local AI | Run models on my own hardware |
-| Linux | Customize my setup until it's perfect (then break it and start over) |
-| Python | Scripts, tools, and experiments |
+| Agen AI | Mengotomatiskan tugas berulang |
+| AI Lokal | Menjalankan model pada perangkat sendiri |
+| Linux | Menyesuaikan dan mengelola lingkungan desktop |
+| Python | Mengembangkan skrip dan alat bantu serta melakukan eksperimen |
 
-## Projects
+## Proyek
 
-> Coming soon: I have many, I just need to pick the best ones to show off.
+Proyek pilihan akan ditampilkan di bagian ini.
 
-<!-- Replace with your real projects, for example: - [**project-name**](https://github.com/username/project-name): one funny line about what it does -->
+<!-- Tambahkan tautan dan deskripsi singkat untuk setiap proyek. -->
 
-## Ask Me About
+## Topik Diskusi
 
-- Setting up Arch Linux without crying (too much)
-- Running AI locally
-- Automating things with AI agents
-- Surviving boarding school with only a few hours of laptop time
+- Instalasi dan konfigurasi Arch Linux
+- Menjalankan AI secara lokal
+- Otomatisasi menggunakan agen AI
+- Pengelolaan waktu penggunaan laptop di lingkungan sekolah berasrama
 
-## Fun Facts
+## Kontak
 
-- My laptop schedule is stricter than my coding schedule.
-- I can rice a desktop faster than I can wake up for the morning schedule.
-- If it can be automated, I'll automate it. If it can't, I'll try anyway.
-
-## Contact
-
-| Platform | Link |
+| Platform | Tautan |
 | :--- | :--- |
 | Instagram | [@syi_ahmmad](https://www.instagram.com/syi_ahmmad/) |
-| TikTok | [@loremp993](https://www.tiktok.com/@loremp993) |
+| TikTok | [@loremp993](https://www.tiktok.com/@loremp993/) |
 | LinkedIn | [Ubaidillah Syifa Ahmad](https://www.linkedin.com/in/ubaidillah-syifa-ahmad-694004372/) |
 | Email | [ubedahmmad@gmail.com](mailto:ubedahmmad@gmail.com) |
-| Phone | +62 896-4998-2681 |
+| Telepon | +62 896-4998-2681 |
 
 ---
 
-<p align="center">Thanks for stopping by! ⭐ a repo if you like what you see.</p>
+<p align="center">Terima kasih telah mengunjungi profil saya.</p>
