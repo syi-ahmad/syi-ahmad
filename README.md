@@ -1,73 +1,63 @@
-# Halo, saya Ubyd
+# Ubaidillah Syifa Ahmad
 
 <p align="center">
-  <img src="assets/akuhsilogo.jpeg" alt="Stiker saya memegang logo HSI Boarding School" width="400">
+  <img src="assets/akuhsilogo.jpeg" alt="Ubyd memegang logo HSI Boarding School" width="400">
 </p>
 
-<p align="center"><i>Saya bangga menjadi bagian dari HSI Boarding School.</i></p>
+<p align="center"><i>Pengembangan Perangkat Lunak · AI Lokal · Otomatisasi</i></p>
 
 ---
 
-## Tentang Saya
+## Profil
 
-Nama saya **Ubaidillah Syifa Ahmad**, biasa dipanggil **Ubyd**. Saya adalah siswa di **HSI Boarding School**. Waktu penggunaan laptop di sekolah terbatas, sehingga saya berusaha memanfaatkannya secara optimal.
+Saya **Ubaidillah Syifa Ahmad**, juga dikenal sebagai **Ubyd**, siswa di **HSI Boarding School**. Saya memiliki minat dalam pengembangan perangkat lunak, khususnya pengembangan aplikasi, penerapan kecerdasan buatan (AI) secara lokal, dan otomatisasi dengan agen AI.
 
-Saya tertarik mengembangkan perangkat lunak, menjalankan **kecerdasan buatan (AI) secara lokal**, serta mengembangkan **agen AI** untuk mengotomatiskan tugas berulang.
+Saya mengembangkan berbagai proyek untuk memperluas keterampilan pemrograman dan mengeksplorasi penerapan teknologi dalam menyelesaikan tugas sehari-hari.
 
-Saya telah mengembangkan sejumlah proyek dan terus memperluas pengalaman melalui proyek baru.
+## Keahlian Teknis
 
-- **Sistem operasi:** Arch Linux dengan Caelestia, sebelumnya Ubuntu
-- **AI:** model lokal, agen AI, dan otomatisasi
-- **Pemrograman:** Flutter, React, Python, dan teknologi lain sesuai kebutuhan proyek
-- **Lokasi:** HSI Boarding School, dengan akses Wi-Fi dan waktu penggunaan laptop yang terbatas
-
-## Keahlian
-
-| Kategori | Teknologi |
+| Bidang | Teknologi |
 | :--- | :--- |
-| Seluler | Flutter, Dart, React Native |
-| Web | React, Three.js, JavaScript, HTML, CSS |
-| Skrip | Python, Bash |
-| Backend | Firebase |
-
-## Terminal Saya
-
-Saya menggunakan Arch Linux, fish shell, dan menu peluncur `AIHUB` untuk mengakses berbagai alat AI melalui pilihan bernomor.
-
-<p align="center">
-  <img src="assets/terminal.png" alt="Terminal Arch Linux yang menampilkan informasi sistem dan menu AIHUB untuk menjalankan alat AI" width="700">
-</p>
+| Pengembangan seluler | Flutter, Dart, React Native |
+| Pengembangan web | React, Three.js, JavaScript, HTML, CSS |
+| Pemrograman dan skrip | Python, Bash |
+| Layanan backend | Firebase |
+| Sistem operasi | Arch Linux, Caelestia |
+| Kecerdasan buatan | Model AI lokal, agen AI, otomatisasi |
 
 ## Bidang Minat
 
-| Bidang | Kegiatan |
-| :--- | :--- |
-| Agen AI | Mengotomatiskan tugas berulang |
-| AI Lokal | Menjalankan model pada perangkat sendiri |
-| Linux | Menyesuaikan dan mengelola lingkungan desktop |
-| Python | Mengembangkan skrip dan alat bantu serta melakukan eksperimen |
+- **Agen AI** — Mengembangkan alur kerja untuk mengotomatiskan tugas berulang.
+- **AI lokal** — Menjalankan dan mengeksplorasi model AI pada perangkat sendiri.
+- **Linux** — Mengonfigurasi lingkungan kerja sesuai kebutuhan pengembangan.
+- **Python** — Mengembangkan skrip dan alat bantu untuk berbagai kebutuhan.
+
+## Lingkungan Pengembangan
+
+Saya menggunakan Arch Linux dengan Caelestia dan fish shell. Menu `AIHUB` membantu saya mengakses alat AI melalui pilihan bernomor.
+
+<p align="center">
+  <img src="assets/terminal.png" alt="Tampilan terminal Arch Linux dengan informasi sistem dan menu AIHUB" width="700">
+</p>
 
 ## Proyek
 
-Proyek pilihan akan ditampilkan di bagian ini.
+Daftar proyek pilihan akan ditambahkan di bagian ini.
 
-<!-- Tambahkan tautan dan deskripsi singkat untuk setiap proyek. -->
+<!-- Tambahkan nama, tautan repositori, dan deskripsi singkat setiap proyek. -->
 
-## Topik Diskusi
+## Diskusi
 
-- Instalasi dan konfigurasi Arch Linux
-- Menjalankan AI secara lokal
-- Otomatisasi menggunakan agen AI
-- Pengelolaan waktu penggunaan laptop di lingkungan sekolah berasrama
+Saya terbuka untuk berdiskusi mengenai pengembangan aplikasi, konfigurasi Linux, AI lokal, dan otomatisasi menggunakan agen AI.
 
 ## Kontak
 
 | Platform | Tautan |
 | :--- | :--- |
-| Instagram | [@syi_ahmmad](https://www.instagram.com/syi_ahmmad/) |
-| TikTok | [@loremp993](https://www.tiktok.com/@loremp993/) |
 | LinkedIn | [Ubaidillah Syifa Ahmad](https://www.linkedin.com/in/ubaidillah-syifa-ahmad-694004372/) |
 | Email | [ubedahmmad@gmail.com](mailto:ubedahmmad@gmail.com) |
+| Instagram | [@syi_ahmmad](https://www.instagram.com/syi_ahmmad/) |
+| TikTok | [@loremp993](https://www.tiktok.com/@loremp993/) |
 | Telepon | +62 896-4998-2681 |
 
 ---
